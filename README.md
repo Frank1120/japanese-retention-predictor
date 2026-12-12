@@ -1,3 +1,7 @@
+# Presentation Upload
+[Python Semester Project - Frank Atwood Jr.pdf](https://github.com/user-attachments/files/36251429/Python.Semester.Project.-.Frank.Atwood.Jr.pdf)
+
+
 # Japanese Retention Predictor
 - This program uses Logistic Regression with multiple input features to predict whether an Anki review was remembered or forgotten. 
 
